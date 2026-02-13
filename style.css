@@ -1,0 +1,35 @@
+body {
+  background-color: #ffffff;
+  font-family: sans-serif;
+}
+.card {
+  background-color: #388f45;
+  padding: 40px;
+  border-radius: 10px;
+  margin: 32px auto;
+  width: 500px;
+}
+.title {
+  color: beige;
+  text-align: center;
+  margin-bottom: 16px;
+}
+.description {
+  color: khaki;
+  text-align: center;
+  margin-bottom: 32px;
+}
+ul {
+  background-color: beige;
+  border-radius: 10px;
+  padding: 32px;
+}
+li {
+  display: block;
+  margin: 16px;
+  padding: 16px 32px;
+  background-color: khaki;
+  color: beige;
+  border-radius: 10px;
+  text-align: center;
+}
